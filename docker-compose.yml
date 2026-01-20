@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  disk-monitor:
+    build: .
+    container_name: disk_monitor
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - /:/mnt/host:ro
